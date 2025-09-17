@@ -41,6 +41,10 @@ stages:
       hash: md5
       md5: b3348597ae856c50ab5ef11f54d091f7
       size: 11374
+      cloud:
+        my_storage:
+          etag: b3348597ae856c50ab5ef11f54d091f7
+          version_id: 00063EF61C7D842C
   evaluate_model:
     cmd: python scripts/evaluate.py
     deps:
@@ -66,3 +70,7 @@ stages:
       hash: md5
       md5: 24da622088a18f30cf856a40992bd66f
       size: 94
+      cloud:
+        my_storage:
+          etag: 24da622088a18f30cf856a40992bd66f
+          version_id: 00063EF61C7D1F57
