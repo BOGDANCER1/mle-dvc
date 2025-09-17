@@ -3,3 +3,4 @@
 ['remote "my_storage"']
     url = s3://s3-student-mle-20250813-30977a78a3-freetrack
     endpointurl = https://storage.yandexcloud.net
+    version_aware = true

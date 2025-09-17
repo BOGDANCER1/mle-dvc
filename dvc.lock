@@ -15,6 +15,10 @@ stages:
       hash: md5
       md5: 9fd25519d819cf82b23dab82662dc39a
       size: 822095
+      cloud:
+        my_storage:
+          etag: 9fd25519d819cf82b23dab82662dc39a
+          version_id: 00063EF590B42D07
   fit_model:
     cmd: python scripts/fit.py
     deps:
@@ -24,8 +28,8 @@ stages:
       size: 822095
     - path: scripts/fit.py
       hash: md5
-      md5: dfc928b34e00e0a4e4e2a24f6ea56162
-      size: 2330
+      md5: 936f88cba3847c9acf051434f6942b1e
+      size: 2318
     params:
       params.yaml:
         auto_class_weights: Balanced
@@ -35,15 +39,15 @@ stages:
     outs:
     - path: models/fitted_model.pkl
       hash: md5
-      md5: 5881e9547e42af7e2f7a7cc17ebd6bf0
-      size: 1098175
+      md5: b3348597ae856c50ab5ef11f54d091f7
+      size: 11374
   evaluate_model:
     cmd: python scripts/evaluate.py
     deps:
     - path: models/fitted_model.pkl
       hash: md5
-      md5: 5881e9547e42af7e2f7a7cc17ebd6bf0
-      size: 1098175
+      md5: b3348597ae856c50ab5ef11f54d091f7
+      size: 11374
     - path: scripts/evaluate.py
       hash: md5
       md5: 5d70612992debfd4dcc5fb02d5e7b5bc
@@ -60,5 +64,5 @@ stages:
     outs:
     - path: cv_results/cv_res.json
       hash: md5
-      md5: 1598350ddd7f9ef86e82b125e36ef44a
-      size: 96
+      md5: 24da622088a18f30cf856a40992bd66f
+      size: 94
